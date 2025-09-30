@@ -1,0 +1,11 @@
+# Node modules
+node_modules/
+
+# Build / dist folders
+build/
+
+# Env files
+*.env
+
+# Logs
+npm-debug.log
